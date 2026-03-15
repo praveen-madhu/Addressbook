@@ -1,0 +1,30 @@
+# Build directories
+build/
+build-*/
+
+# qmake generated
+Makefile
+*.o
+*.a
+moc_*
+ui_*
+qrc_*
+*.pro.user
+*.pro.user.*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Binaries
+addressbook
+addressbook_tests
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
